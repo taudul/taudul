@@ -34,8 +34,6 @@ status:     ► PLAY — something big is coming...
 <br/>
 <img src="https://streak-stats.demolab.com?user=taudul&hide_border=true&background=0D0D0D&stroke=2A2A2A&ring=02B7B6&fire=B70202&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=02B7B6&sideLabels=A0A0A0&dates=5A5A5A&border_radius=12" width="100%" alt="streak" />
 <br/><br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=taudul&bg_color=0D0D0D&color=A0A0A0&line=02B7B6&point=FFFFFF&area=true&area_color=02B7B6&hide_border=true&radius=12&custom_title=SIGNAL%20%E2%80%94%20LAST%2030%20DAYS" width="100%" alt="activity graph" />
-<br/><br/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taudul/taudul/output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taudul/taudul/output/snake-light.svg" />
