@@ -85,7 +85,7 @@ def render(total, first, cur, longest, today):
     font = base64.b64encode((HERE / "VCROSDMono.woff2").read_bytes()).decode()
     W, H = 1200, 300
     cols = [
-        (200, f"{total}", "TOTAL TRANSMISSIONS", f"{first.strftime('%b %d %Y').upper()} - PRESENT"),
+        (200, f"{total}", "TOTAL CONTRIBUTIONS", f"{first.strftime('%b %d %Y').upper()} - PRESENT"),
         (600, f"{cur[0]}", "CURRENT STREAK", fmt(cur[1])),
         (1000, f"{longest[0]}", "LONGEST STREAK", fmt(longest[1])),
     ]
