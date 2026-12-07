@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate contribution snake & stats
 
 on:
   schedule:
@@ -15,6 +15,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
+
       - name: Generate snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
@@ -22,6 +24,11 @@ jobs:
           outputs: |
             dist/snake-dark.svg?palette=github-dark&color_snake=#b70202&color_dots=#161b22,#03403f,#027a79,#02b7b6,#7ff5f4
             dist/snake-light.svg?color_snake=#b70202&color_dots=#ebedf0,#b3f0ef,#5fd9d8,#02b7b6,#027a79
+
+      - name: Generate stats card
+        run: python3 .github/scripts/stats.py "${{ github.repository_owner }}" dist/stats.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4

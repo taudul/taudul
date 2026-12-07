@@ -32,7 +32,7 @@ status:     ► PLAY — something big is coming...
 
 <div align="center">
 <br/>
-<img src="https://streak-stats.demolab.com?user=taudul&hide_border=true&background=0D0D0D&stroke=2A2A2A&ring=02B7B6&fire=B70202&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=02B7B6&sideLabels=A0A0A0&dates=5A5A5A&border_radius=12" width="100%" alt="streak" />
+<img src="https://raw.githubusercontent.com/taudul/taudul/output/stats.svg" width="100%" alt="contribution stats" />
 <br/><br/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taudul/taudul/output/snake-dark.svg" />
