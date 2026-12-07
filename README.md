@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://taudul.dev"><img src="./assets/header.svg?v=2" width="100%" alt="CHANNEL 00 — Hi! I'm Jacob, a data engineer from Łódź. Turning raw data into signal." /></a>
+<a href="https://taudul.dev"><img src="./assets/header-v2.svg" width="100%" alt="CHANNEL 00 — Hi! I'm Jacob, a data engineer from Łódź. Turning raw data into signal." /></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=2600&pause=900&color=02B7B6&center=true&vCenter=true&width=700&lines=%3E+tuning+in+to+channel+00...;%3E+architecting+data+ecosystems;%3E+wiring+APIs+together;%3E+automating+the+boring+stuff;%3E+something+big+is+coming..." alt="typing" />
 
